@@ -174,6 +174,6 @@ foreach ($deprecatedHeader in $deprecatedHeaders) {
 }
 
 if ($headersToRestore.Count -gt 0) {
-    git restore --source=origin/main --worktree -- $headersToRestore
+    git restore --source=upstream/main --worktree -- $headersToRestore
     ThrowOnNativeProcessError
 }
